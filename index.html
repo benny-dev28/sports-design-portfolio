@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eben Daodu · Sports design portfolio</title>
+<meta name="claude:search" content="A one-page portfolio of football graphic design made for sports agencies and a football consultancy. Visitors scroll a dark gallery of poster-style social graphics, including signing announcements, rankings and data tables, and tap any piece to view it full size. It resembles a designer's Behance or Dribbble showcase.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0d;--band:#16161a;--ink:#f4f4f2;--mute:#a3a3a8;--red:#e8102e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+h1,h2,.big{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.02;margin:0;text-transform:uppercase}
+header{padding:28px 0 0}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+nav b{color:var(--ink);font-weight:600}
+nav div{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(32px,6vw,72px) 0}
+.hero h1{font-size:clamp(44px,8vw,96px)}
+.hero h1 span{color:var(--red)}
+.hero p{color:var(--mute);max-width:52ch;font-size:17px;margin:22px 0 0}
+.stats{display:flex;gap:36px;margin-top:32px;flex-wrap:wrap}
+.stats div{font-size:14px;color:var(--mute)}
+.stats .big{display:block;font-size:44px;color:var(--ink)}
+.stack3{position:relative;aspect-ratio:1/1}
+.stack3 img{position:absolute;width:52%;border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.6);cursor:zoom-in}
+.stack3 img:nth-child(1){left:0;top:8%;transform:rotate(-6deg)}
+.stack3 img:nth-child(2){left:48%;top:4%;transform:rotate(5deg)}
+.stack3 img:nth-child(3){left:24%;top:16%;z-index:2}
+section{padding:clamp(48px,7vw,88px) 0;border-top:1px solid #222}
+section:nth-of-type(even){background:var(--band)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.head h2{font-size:clamp(34px,5vw,52px)}
+.head p{color:var(--mute);max-width:56ch;margin:10px 0 0}
+.head .n{font-family:Anton,sans-serif;font-size:15px;color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px}
+figure{margin:0}
+figure button{all:unset;display:block;width:100%;cursor:zoom-in;border-radius:6px;overflow:hidden;aspect-ratio:3/4;background:#000}
+figure button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+figure button:hover img{transform:scale(1.03)}
+figcaption{padding-top:12px;font-size:15px}
+figcaption b{display:block;font-weight:600}
+figcaption span{color:var(--mute);font-size:14px}
+footer{padding:56px 0;border-top:1px solid #222}
+footer .big{font-size:clamp(32px,5vw,52px)}
+footer p{color:var(--mute);margin:12px 0 0}
+dialog{border:0;padding:0 0 72px;overflow:visible;background:transparent;max-width:min(92vw,900px);max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{display:block;max-width:100%;max-height:84vh;margin:auto;border-radius:6px}
+dialog p{color:#ddd;text-align:center;margin:12px 0 0;font-size:15px}
+.ctl{position:fixed;inset:auto 0 16px 0;display:flex;justify-content:center;gap:10px}
+.ctl button{width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#000;font:600 20px Inter,sans-serif;cursor:pointer}
+.ctl button:focus-visible{outline:3px solid var(--red)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.stack3{max-width:440px;width:100%;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){figure img{transition:none}}
+</style></head><body>
+<header class="wrap">
+  <nav><b>Eben Daodu · Sports design</b><div><a href="#consultancy">Consultancy</a><a href="#agency">Agency</a><a href="#club">Club</a><a href="#contact">Contact</a></div></nav>
+  <div class="hero">
+    <div>
+      <h1>Football graphics for <span>agencies</span> &amp; consultancies</h1>
+      <p>Signing announcements, rankings and data stories designed for player management agencies and a football consultancy covering the J.League and beyond.</p>
+      <div class="stats">
+        <div><span class="big">9</span>Selected works</div>
+        <div><span class="big">4</span>Clients</div>
+        <div><span class="big">3</span>Leagues covered</div>
+      </div>
+    </div>
+    <div class="stack3" id="stack"></div>
+  </div>
+</header>
+
+<section id="consultancy"><div class="wrap">
+  <div class="head"><div><span class="n">Sports consultancy</span><h2>Red Horizon Football Consultancy</h2><p>Editorial and data-led social content on Japanese football: rankings, market values and coaching shortlists in the consultancy's red and black identity.</p></div></div>
+  <div class="grid" data-set="consultancy"></div>
+</div></section>
+
+<section id="agency"><div class="wrap">
+  <div class="head"><div><span class="n">Sports agency</span><h2>Signings &amp; welcomes</h2><p>Announcement graphics for player management agencies: done deals and new client welcomes, built around the player and the club's colours.</p></div></div>
+  <div class="grid" data-set="agency"></div>
+</div></section>
+
+<section id="club"><div class="wrap">
+  <div class="head"><div><span class="n">Matchday</span><h2>Club celebration</h2><p>A trophy-win poster for Manchester City's FA Cup triumph.</p></div></div>
+  <div class="grid" data-set="club"></div>
+</div></section>
+
+<footer class="wrap" id="contact">
+  <div class="big">Let's work together</div>
+  <p>Eben Daodu is available for agency, consultancy and club design work.</p>
+  <p style="font-size:18px;color:var(--ink)">Email: <a href="mailto:daodueben@gmail.com">daodueben@gmail.com</a><br>Phone / WhatsApp: <a href="tel:+2348107981910">+234 810 798 1910</a></p>
+</footer>
+
+<dialog id="dlg"><img id="dimg" alt=""><p id="dcap"></p><div class="ctl"><button id="prev" aria-label="Previous">‹</button><button id="close" aria-label="Close">✕</button><button id="next" aria-label="Next">›</button></div></dialog>
+
+<script>{
+const W=[
+ {f:'coaching-candidates',t:'J.League coaching candidates',c:'Red Horizon Football Consultancy',s:'consultancy'},
+ {f:'j1-valuable-teams',t:'J1 League most valuable teams 2026',c:'Red Horizon Football Consultancy',s:'consultancy'},
+ {f:'jleague-signings',t:'Top 10 foreign signings in the J.League',c:'Red Horizon Football Consultancy',s:'consultancy'},
+ {f:'influential-people',t:'Top 10 most influential people in Japanese football',c:'Red Horizon Football Consultancy',s:'consultancy'},
+ {f:'peace-hiroshima',t:'Peace in Hiroshima, Japan',c:'Red Horizon Football Consultancy',s:'consultancy'},
+ {f:'done-deal-campos',t:'Done deal: Miguel Campos to Shanghai Port',c:'Panthers Sports Management',s:'agency'},
+ {f:'welcome-ferizi',t:'Welcome Albin Ferizi',c:'One on One Sportsmanagement',s:'agency'},
+ {f:'welcome-gansallo',t:'Welcome Peter Gansallo',c:'Player welcome graphic',s:'agency'},
+ {f:'fa-cup-champions',t:'FA Cup champions',c:'Manchester City',s:'club'}
+];
+const src=w=>'img/'+w.f+'.jpg';
+document.querySelectorAll('[data-set]').forEach(g=>{
+ g.innerHTML=W.map((w,i)=>w.s!==g.dataset.set?'':`<figure><button data-i="${i}" aria-label="View ${w.t} full size"><img src="${src(w)}" alt="${w.t}" loading="lazy"></button><figcaption><b>${w.t}</b><span>${w.c}</span></figcaption></figure>`).join('');
+});
+document.getElementById('stack').innerHTML=[2,0,5].map(i=>`<img src="${src(W[i])}" alt="${W[i].t}" data-i="${i}">`).join('');
+const d=document.getElementById('dlg');let cur=0;
+const show=i=>{cur=(i+W.length)%W.length;const w=W[cur];const im=document.getElementById('dimg');im.src=src(w);im.alt=w.t;document.getElementById('dcap').textContent=w.t+' · '+w.c};
+const open=i=>{show(i);if(!d.open)d.showModal()};
+const shut=()=>{d.close()};
+d.addEventListener('click',e=>{if(e.target===d)shut()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)open(+b.dataset.i)});
+document.getElementById('prev').onclick=()=>show(cur-1);
+document.getElementById('next').onclick=()=>show(cur+1);
+document.getElementById('close').onclick=shut;
+document.addEventListener('keydown',e=>{if(!d.open)return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+}</script>
+</body></html>
